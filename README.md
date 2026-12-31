@@ -1,7 +1,6 @@
 # 基于预训练语言模型的中文新闻主题分类系统
 
-> **代码仓库**：https://github.com/<用户名>/chinese-news-classification
-> （请将本项目源码上传至 GitHub/Gitee/GitLab 公开仓库后，在此处填写实际链接）
+> **代码仓库**：https://github.com/0Yixuan0/chinese-news-classifier
 
 ## 一、项目简介
 
